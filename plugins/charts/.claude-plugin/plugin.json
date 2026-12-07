@@ -1,0 +1,15 @@
+{
+  "name": "charts",
+  "version": "0.5.0",
+  "description": "A chart tool for Claude: a braille line chart or sparkline rows under the tool row, from inline numbers, a CSV, TSV or JSON file, or live polling of read-only MCP tools or public URLs. Adds /chart-stop.",
+  "author": {
+    "name": "Valentin"
+  },
+  "homepage": "https://github.com/valentin-naboka/claude-charts",
+  "repository": "https://github.com/valentin-naboka/claude-charts",
+  "license": "MIT",
+  "engines": {
+    "claude-code": ">=2.1.337"
+  },
+  "types": "./types/index.d.ts"
+}

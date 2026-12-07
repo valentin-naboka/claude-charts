@@ -1,0 +1,8 @@
+# Written by Claude Code when it loads a mod: API types and this machine's MCP tool list.
+.claude-plugin/types/
+plugins/*/.claude-plugin/types/
+.mcpb-cache/
+tests/out/
+node_modules/
+.DS_Store
+*.log
