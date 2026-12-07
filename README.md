@@ -2,6 +2,8 @@
 
 A Claude Code mod that gives Claude a `chart` tool. Claude passes it numbers, a CSV, TSV or JSON file, or queries to re-run on a timer. The chart is drawn under the tool's row: a braille line chart in the terminal, sparkline rows elsewhere. Claude gets a short text summary back, not the drawing.
 
+https://github.com/user-attachments/assets/96b7d5c8-a4b9-4317-980d-fd275dc16881
+
 ```text
 API latency (ms), 09:00-10:00
 ━ p50 39 ms  ━ p95 120 ms
